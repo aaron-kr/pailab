@@ -13,4 +13,6 @@ tags: ["Big Data"]
 featured: false
 date: 2026-05-22
 keywords: ["Machine Learning", "Elemental Properties", "Melting Point", "Boiling Point", "Multi-target Regression"]
+awards: "Excellent Student Paper"
+awards_ko: "학생우수논문상"
 ---

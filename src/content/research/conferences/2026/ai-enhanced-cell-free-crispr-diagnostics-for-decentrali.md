@@ -13,4 +13,6 @@ tags: ["Physical AI", "Computer Vision", "Medical AI", "Edge AI"]
 featured: false
 date: 2026-05-22
 keywords: ["CRISPR Diagnostics", "Paper-based Biosensor", "Machine Learning", "Low-cost Detection", "Decentralized Healthcare"]
+awards: "Excellent Student Paper"
+awards_ko: "학생우수논문상"
 ---

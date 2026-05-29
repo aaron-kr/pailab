@@ -13,4 +13,6 @@ tags: ["Physical AI", "Education"]
 featured: false
 date: 2026-05-22
 keywords: ["Rough Vacuum", "Diaphragm Pump", "Semiconductor Education", "Low-Cost System Design", "Pump-down Characterization"]
+awards: "Excellent Student Paper"
+awards_ko: "학생우수논문상"
 ---
