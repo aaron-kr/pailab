@@ -58,6 +58,11 @@ const orgJsonLd = {
   },
   "description": "Research group based in Jeonju, Korea, working at the intersection of machine learning, embedded hardware, and physical systems."
 };
+
+// Analytics (GoatCounter: free, no cookies, no consent banner). Paste your site
+// code from https://www.goatcounter.com (e.g. "pailab" for pailab.goatcounter.com).
+// Empty = no tracking script at all.
+const GOATCOUNTER = "";
 ---
 
 <!doctype html>
@@ -116,6 +121,9 @@ const orgJsonLd = {
       }
     })();
   </script>
+  {GOATCOUNTER && import.meta.env.PROD && (
+    <script is:inline async data-goatcounter={`https://${GOATCOUNTER}.goatcounter.com/count`} src="//gc.zgo.at/count.js"></script>
+  )}
 </head>
 
 <body
