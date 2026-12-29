@@ -20,6 +20,9 @@ export async function GET(_ctx: APIContext) {
     }));
 
   return new Response(JSON.stringify({ notes }), {
-    headers: { "Content-Type": "application/json" },
+    headers: {
+      "Content-Type": "application/json",
+      "Access-Control-Allow-Origin": "*",
+    },
   });
 }
